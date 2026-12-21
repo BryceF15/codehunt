@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "codehunt: Promo Codes That Work",
+  "short_name": "codehunt",
+  "version": "1.1.0",
+  "description": "Finds promo codes for the store you're on, ranks them by how likely they are to work, and can test them in your cart.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Find promo codes for this store",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "options_page": "options/options.html",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://api.firecrawl.dev/*"],
+  "optional_host_permissions": ["https://*/*"],
+  "minimum_chrome_version": "116"
+}

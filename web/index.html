@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="codehunt">
+  <title>codehunt: promo codes that work</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="icons/icon-192.png" alt=""><span>codehunt</span></div>
+    <button id="openSettings" class="icon" aria-label="Settings">⚙</button>
+  </header>
+
+  <main>
+    <form id="searchForm" class="card">
+      <label for="store">Store</label>
+      <input id="store" placeholder="Store name or website, e.g. allbirds.com" autocomplete="off" autocapitalize="none" required>
+      <label for="item">Product <span class="opt">(optional)</span></label>
+      <input id="item" placeholder="e.g. Tree Runners" autocomplete="off">
+      <div class="actions">
+        <button type="submit" class="primary" data-mode="quick">Quick scan</button>
+        <button type="submit" class="secondary" data-mode="deep">Deep hunt</button>
+      </div>
+    </form>
+
+    <div id="status" class="status" hidden><span class="spinner"></span><span id="statusText"></span></div>
+    <div id="error" class="error" hidden></div>
+    <div id="verdict" class="verdict" hidden></div>
+    <ol id="results"></ol>
+    <details id="saveWrap" class="card savewrap" hidden>
+      <summary>Other ways to save</summary>
+      <ul id="savings"></ul>
+    </details>
+    <p id="meta" class="meta"></p>
+    <section id="recent" class="recent" hidden><h2>Recent</h2><div id="recentList"></div></section>
+  </main>
+
+  <dialog id="settings">
+    <form method="dialog" class="settings">
+      <h2>Settings</h2>
+      <fieldset>
+        <legend>How to reach Firecrawl</legend>
+        <label class="radio"><input type="radio" name="conn" value="direct" checked> My API key (stored only on this device)</label>
+        <label class="radio"><input type="radio" name="conn" value="relay"> My relay (keeps the key off this device)</label>
+      </fieldset>
+      <div id="directFields">
+        <label for="apiKey">Firecrawl API key</label>
+        <input id="apiKey" type="password" placeholder="fc-…" autocomplete="off">
+        <p class="hint">Free key at <a href="https://www.firecrawl.dev/app/api-keys" target="_blank" rel="noopener">firecrawl.dev</a>.</p>
+      </div>
+      <div id="relayFields" hidden>
+        <label for="relayUrl">Relay URL</label>
+        <input id="relayUrl" placeholder="https://codehunt-relay.you.workers.dev" autocomplete="off" autocapitalize="none">
+        <label for="relayToken">Relay passphrase</label>
+        <input id="relayToken" type="password" autocomplete="off">
+        <p class="hint">See worker/README.md to deploy one free on Cloudflare.</p>
+      </div>
+      <label for="perQuery">Pages read per search</label>
+      <select id="perQuery"><option value="3">3 (thrifty)</option><option value="5" selected>5</option><option value="8">8 (thorough)</option></select>
+      <label class="radio"><input type="checkbox" id="exhaustive" checked> Never give up (sweep every source when nothing solid turns up)</label>
+      <div class="actions">
+        <button value="cancel" class="secondary" formnovalidate>Cancel</button>
+        <button id="saveSettings" value="save" class="primary">Save</button>
+      </div>
+      <button id="forget" type="button" class="link">Forget learned results</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

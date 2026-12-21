@@ -1,0 +1,57 @@
+{
+ "FEED": [
+  {
+   "code": "1DESC9V7CBR6",
+   "description": "15% off",
+   "discount": "15%",
+   "expires_at": null,
+   "verified": true,
+   "last_worked_at": "2026-12-17T16:29:49Z",
+   "likely_personal": false,
+   "sources": [
+    {
+     "provider": "joinhoney-com",
+     "url": "https://www.joinhoney.com/shop/allbirds",
+     "verified": true,
+     "expires_at": null,
+     "last_worked_at": "2026-12-17T16:29:49Z",
+     "signals": {
+      "uses": 117
+     }
+    }
+   ]
+  },
+  {
+   "code": "WELCOME10",
+   "description": "Save 10% on your entire order with code at Allbirds.",
+   "discount": null,
+   "verified": false,
+   "last_worked_at": null,
+   "likely_personal": false,
+   "sources": [
+    {
+     "provider": "promocodes-com",
+     "url": "https://www.promocodes.com/allbirds-coupons",
+     "verified": false
+    }
+   ]
+  },
+  {
+   "code": "DEAL16",
+   "description": "Apply code \"DEAL16\" and save 16%. This deal ends December 31.",
+   "discount": "16% off + free shipping w/ $75",
+   "verified": null,
+   "last_worked_at": null,
+   "likely_personal": false,
+   "sources": [
+    {
+     "provider": "dealnews-com",
+     "url": "https://www.dealnews.com/s59798/Allbirds/21817703.html",
+     "verified": null,
+     "expires_at": "2026-12-31T23:59:59-05:00"
+    }
+   ]
+  }
+ ],
+ "REDDIT": "r/frugalmalefashion\nPosted by u/someone 3 days ago\nAllbirds code **DEAL16** still works, just used it for 16% off my Tree Runners. Confirmed.\n> reply: SUMMER20 didn't work for me, says expired\nreply 2 days ago: use code FLOCK25 for 25% off (expires 12/01/2026)\nreply: my employee code STAFF40XY gets 40% off lol\nCheck https://www.allbirds.com/products/ABC123XYZ and 1080P video in 4K. Thanks, ANYONE?\nSUNTASHASUNTASHA 15% off with code\n"
+}

@@ -1,0 +1,12 @@
+body { width: auto; max-height: none; }
+main { max-width: 520px; margin: 40px auto; padding: 0 20px; }
+.brand { margin-bottom: 20px; }
+.brand img { width: 32px; height: 32px; }
+h1 { font-size: 20px; margin: 0; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+label { font-weight: 600; display: block; }
+.hint { color: var(--mute); margin: 4px 0 10px; }
+a { color: var(--accent); }
+input, select { width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px; }
+.row { display: flex; align-items: center; gap: 12px; margin: 4px 0 24px; }
+.ok { color: var(--good); font-weight: 600; }

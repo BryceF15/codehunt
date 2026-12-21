@@ -1,0 +1,7 @@
+name = "codehunt-relay"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Set to your Pages URL (e.g. "https://you.github.io") to accept requests only from your app.
+ALLOWED_ORIGIN = "*"

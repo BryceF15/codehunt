@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>codehunt settings</title>
+  <link rel="stylesheet" href="../popup/popup.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <div class="brand"><img src="../icons/icon-48.png" alt=""><h1>codehunt settings</h1></div>
+
+    <section>
+      <label for="key">Firecrawl API key</label>
+      <p class="hint">codehunt searches the web through Firecrawl. Get a free key at
+        <a href="https://www.firecrawl.dev/app/api-keys" target="_blank" rel="noopener">firecrawl.dev</a>. It is stored only in this browser.</p>
+      <input id="key" type="password" autocomplete="off" spellcheck="false" placeholder="fc-…">
+    </section>
+
+    <section>
+      <label for="per">Pages read per search</label>
+      <p class="hint">More pages find more codes but use more credits. A quick scan costs about 15–40 credits and a deep hunt about 80–150.</p>
+      <select id="per"><option value="3">3 (thrifty)</option><option value="5" selected>5 (default)</option><option value="8">8 (thorough)</option></select>
+    </section>
+
+    <section>
+      <label><input id="exh" type="checkbox" style="width:auto;margin-right:8px" checked>Never give up</label>
+      <p class="hint">When a deep hunt finds no solid code, keep going: sweep every coupon site, the store's own pages and emails, creator and podcast codes, and social posts. Costs about 60–120 more credits, only when needed.</p>
+    </section>
+
+    <div class="row">
+      <button id="save" class="primary">Save</button>
+      <span id="saved" class="ok" hidden>Saved</span>
+    </div>
+
+    <section class="danger">
+      <label>What codehunt has learned</label>
+      <p class="hint" id="learned"></p>
+      <button id="reset" class="secondary">Forget learned results</button>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
